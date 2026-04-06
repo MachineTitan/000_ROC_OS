@@ -1,0 +1,15 @@
+Here is how the new system works:
+Chat History Panel:
+In the left sidebar (under the persona's profile), there is now a "Chat History" section.
+On mobile, there is a "History" button in the top chat header.
+Every time you start talking, it automatically creates a new session and titles it based on your first message.
+You can click any old session in the list to instantly load that conversation and pick up right where you left off.
+New Session Button:
+There is a small [+] button next to "Chat History". Clicking this clears the screen and starts a brand new, blank session with that persona.
+Delete Session:
+The "Clear" button in the top right has been changed to "DELETE SESSION".
+Clicking it will permanently delete only the specific session you are currently viewing. Your other saved sessions for that persona will remain safe.
+Help & Info Updates:
+I updated the System Info & Help modal (top right corner).
+Added a note about Firebase Quotas so you know what happens if you hit the daily limit (it resets the next day).
+Added explanations for the new Chat Sessions, Voice/Attachments, and Multimedia Tools.

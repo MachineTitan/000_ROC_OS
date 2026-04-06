@@ -1,0 +1,5 @@
+{
+  "name": "Emily.OS Workstation",
+  "description": "A retro-styled workstation desktop featuring a rolodex, multimedia tools, and Emily, an integrated AI persona.",
+  "requestFramePermissions": ["microphone"]
+}
